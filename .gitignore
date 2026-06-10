@@ -1,0 +1,23 @@
+# Python virtualenv — never commit
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Replit local state
+.breakpoints
+.upm/
+.pythonlibs/
+
+# Local logs / secrets
+log.txt
+.env
+.env.*
+!.env.example
+
+# OS cruft
+.DS_Store
+Thumbs.db
